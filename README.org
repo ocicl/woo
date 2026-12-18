@@ -4,7 +4,7 @@ A fast non-blocking HTTP server on top of libev
 
 |---------+------------------------------------------|
 | source  | git:https://github.com/fukamachi/woo.git |
-| commit  | 51b8cb2                                  |
+| commit  | 64d3ea0                                  |
 | systems | woo                                      |
 |---------+------------------------------------------|
  
